@@ -1,0 +1,46 @@
+body {
+	background-color: gray;
+}
+.postcard {
+	border: black solid 3px;
+	background: white;
+	width: 400px;
+	height: 300px;
+	margin: auto;
+}
+.postcard-header {
+	font-family: "fascinate", cursive;
+	display: flex;
+	padding: 5px;
+}
+.postcard-header img {
+	width: 50px;
+	height: 50px;
+}
+.postcard-header h1 {
+	width: 100%;
+	margin: auto;
+}
+.postcard-body {
+	display: flex;
+	font-family: "fascinate", cursive;
+}
+.body-left {
+	margin-top: none;
+	padding: 5px;
+	border: none;
+	font-size: 15px;
+}
+.body-right {
+	margin: auto;
+	margin-top: none;
+	padding: 5px;
+}
+.body-right tr input {
+	border: border-bottom gray solid 1px;
+}
+.postcard-footer {
+	font-family: "fascinate", cursive;
+	text-align: center;
+	margin: auto;
+}
